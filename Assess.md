@@ -26,7 +26,9 @@ Assess displays a list of collected news items from various sources, which can b
 
 ## Screenshots
 News items filted by tag "Google", range "week" and sorted by relevance
-![Screenshot from 2023-06-14 17-30-03](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/4c37a4cd-31a4-4870-8323-39ce1b391256)
+![assess-1](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/4c37a4cd-31a4-4870-8323-39ce1b391256)
 
+Selected items can be merged or added to reports (buttom bar appears)
+![assess-2](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/de817286-816d-4e2d-ad96-3a50372d36d5)
 
 
