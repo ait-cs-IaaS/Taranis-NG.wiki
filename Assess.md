@@ -1,4 +1,4 @@
-## Table of Contents
+### Assess
 * [Description](#description)
 * [Functionalities](#functionalities)
 * [Screenshots](#screenshots)
