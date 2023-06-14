@@ -5,6 +5,6 @@ This sides displays all collected news items from various sources.
 ### Filter
 ### Items display
 
-![asses](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/7146261d-11ff-4a95-8cc5-1ef57fb7b9d3)
 
 
+file:///home/woisetschlaegere/Pictures/Screenshots/Screenshot%20from%202023-06-14%2016-55-40.png
