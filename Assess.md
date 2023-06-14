@@ -22,7 +22,7 @@ Assess displays a list of collected news items from various sources, which can b
 * [DEBUG] reload: 
 
 ### Item Display
-
+* Each item or item aggregation can be displayed in more detail (open & details button). 
 
 ## Screenshots
 News items filtered by tag "Google", range "week" and sorted by relevance
@@ -31,4 +31,6 @@ News items filtered by tag "Google", range "week" and sorted by relevance
 Selected items can be merged or added to reports (bottom bar appears)
 ![assess-2](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/de817286-816d-4e2d-ad96-3a50372d36d5)
 
+Detail view a news item aggregate (3 joined news items)
+![Screenshot from 2023-06-14 17-51-38](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/30e451cb-0f63-4eb8-b629-aadb7431c807)
 
