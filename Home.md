@@ -3,6 +3,8 @@ Welcome to the Taranis-NG wiki!
 ## Functionality  
 
 
+## Deployment 
+Details on how to deploy the application can be found here: [Deployment - How-to](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/Deployment)
 
 
 ## Issue Tracker
