@@ -1,3 +1,10 @@
+# Table of Contents
+[Description](#description)
+[Functionalities](#functionalities)
+
+![asses](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/40a030b7-f549-42e7-8042-80ad38efecbf)
+
+
 ## Description
 This sides displays all collected news items from various sources. 
 
@@ -5,7 +12,3 @@ This sides displays all collected news items from various sources.
 ### Filter
 ### Items display
 
-
-
-
-![asses](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/65ed48d8-a5ae-4232-b999-60e7b2ef6073)
