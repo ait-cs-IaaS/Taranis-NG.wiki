@@ -1,4 +1,3 @@
-### Assess
 * [Description](#description)
 * [Functionalities](#functionalities)
 * [Screenshots](#screenshots)
