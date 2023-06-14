@@ -12,14 +12,14 @@ Assess displays a list of collected news items from various sources, which can b
 * search: items can be filtered by string search
 * display: number of items displayed per page 
 * offset: number that defines first item displayed
-* source group:
-* source: filter by source 
+* source group: filter items by particular source group
+* source: filter items by source 
 * range: define what time range (all, today, last week) is displayed
 * tag: filter by item's tag
 * read, important, items in reports, relevant: filter by item's state
 * sort: filter by published date, relevance
-* chart properties: 
-* debug - reload: 
+* [DEBUG] chart properties: change threshold and max of second y-axis in item's graphic
+* [DEBUG] reload: 
 
 ### Item Display
 
