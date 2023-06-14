@@ -2,6 +2,10 @@ Welcome to the Taranis-NG wiki!
 
 ## Functionality  
 
+Taranis-NG comes with following functionalities: 
+
+- [Assess](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/Assess)
+
 
 ## Deployment 
 Details on how to deploy the application can be found here: [Deployment instructions](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/Deployment)
