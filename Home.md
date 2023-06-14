@@ -8,4 +8,4 @@ Details on how to deploy the application can be found here: [Deployment instruct
 
 
 ## Issue Tracker
-Please add issues (new features, bugs,...) to following page: [Issue Tracker](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/Issue-Tracker)
+Please add issues (new features, bugs, etc.) to following page: [Issue Tracker](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/Issue-Tracker)
