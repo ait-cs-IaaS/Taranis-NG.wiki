@@ -2,7 +2,7 @@ Welcome to the Taranis-NG wiki!
 
 ## Functionality  
 
-Taranis-NG comes with following functionalities: 
+Taranis-NG provides following functionalities: 
 
 - [Assess](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/Assess)
 
