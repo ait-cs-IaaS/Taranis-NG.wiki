@@ -27,8 +27,7 @@ Items in list view:
 * add to report: Add item to a report 
 * unread, mark as read, mark as important: item's state changes
 * delete: delete item
-
-If multiple items are selected, those can be merged or added to reports at once (buttons in bottom bar appear).  
+* If multiple items are selected, those can be merged or added to reports at once (buttons in bottom bar appear).  
 
 Detail view: 
 * Relevance of item/aggregate can be changed with "up/down" buttons 
