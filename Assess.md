@@ -5,7 +5,7 @@
 
 
 ## Description
-Assess displays a list of collected news items from various sources, which can be searched, filtered, and sorted based on different attributes (see [Filters](#Filters)). Furthermore, news items can be merged, add to reports and inspected in detail  (see [Item display](#Item-display)).
+Assess displays a list of collected news items from various sources, which can be searched, filtered, and sorted based on different attributes (see [Filters](#Filters)). Furthermore, news items can be merged, add to reports, inspected in detail and have their state changed  (see [Items](#Items)).
 
 ## Functionalities
 ### Filters
@@ -21,8 +21,14 @@ Assess displays a list of collected news items from various sources, which can b
 * [DEBUG] chart properties: change threshold and max of second y-axis in item's graphic
 * [DEBUG] reload: 
 
-### Item Display
-* Each item or item aggregation can be displayed in more detail (open & details button). 
+### Items
+* open & details: Each item or item aggregation can be displayed in more detail
+* add to report: Add item to a report 
+* unread, mark as read, mark as important: item's state changes
+* delete: delete item
+
+If multiple items are selected, those can be merged or added to reports at once (buttons in bottom bar appear).  
+
 
 ## Screenshots
 News items filtered by tag "Google", range "week" and sorted by relevance
