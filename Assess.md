@@ -13,4 +13,5 @@ Assess displays a list of collected news items from various sources, which can b
 
 
 ## Screenshots
-![Screenshot from 2023-06-14 17-22-18](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/c510ab8e-619d-4353-99d8-8dc73afa5635)
+
+
