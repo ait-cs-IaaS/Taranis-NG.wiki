@@ -9,11 +9,23 @@ Assess displays a list of collected news items from various sources, which can b
 
 ## Functionalities
 ### Filters
+* search: items can be filtered by string search
+* display: number of items displayed per page 
+* offset: number that defines first item displayed
+* source group:
+* source: filter by source 
+* range: define what time range (all, today, last week) is displayed
+* tag: filter by item's tag
+* read, important, items in reports, relevant: filter by item's state
+* sort: filter by published date, relevance
+* chart properties: 
+* debug - reload: 
+
 ### Item Display
 
 
 ## Screenshots
-News items filted by tag "Google", range "Week" and sorted by relevance
+News items filted by tag "Google", range "week" and sorted by relevance
 ![Screenshot from 2023-06-14 17-30-03](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/4c37a4cd-31a4-4870-8323-39ce1b391256)
 
 
