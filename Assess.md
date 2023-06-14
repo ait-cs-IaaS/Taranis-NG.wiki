@@ -22,6 +22,7 @@ Assess displays a list of collected news items from various sources, which can b
 * [DEBUG] reload: 
 
 ### Items
+Items in list view:
 * open & details: Each item or item aggregation can be displayed in more detail
 * add to report: Add item to a report 
 * unread, mark as read, mark as important: item's state changes
@@ -29,6 +30,7 @@ Assess displays a list of collected news items from various sources, which can b
 
 If multiple items are selected, those can be merged or added to reports at once (buttons in bottom bar appear).  
 
+In detail view: Relevance of item/aggregate can be changed with "up/down" buttons. 
 
 ## Screenshots
 News items filtered by tag "Google", range "week" and sorted by relevance
