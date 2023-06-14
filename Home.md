@@ -1,4 +1,4 @@
-Welcome to the Taranis-NG wiki!
+## Welcome to the Taranis-NG wiki!
 
 ## Functionality  
 
