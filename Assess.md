@@ -30,7 +30,8 @@ Items in list view:
 
 If multiple items are selected, those can be merged or added to reports at once (buttons in bottom bar appear).  
 
-In detail view: Relevance of item/aggregate can be changed with "up/down" buttons. 
+Detail view: 
+* Relevance of item/aggregate can be changed with "up/down" buttons 
 
 ## Screenshots
 News items filtered by tag "Google", range "week" and sorted by relevance
