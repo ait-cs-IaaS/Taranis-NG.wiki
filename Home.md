@@ -5,7 +5,7 @@
 Taranis-NG provides following functionalities: 
 
 - [Assess](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/Assess)
-- [Analyze](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/Analyze)
+- [Analyze/Report](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/Analyze-&-Report)
 
 
 ## Deployment 
