@@ -2,8 +2,9 @@
 * [Screenshots](#screenshots)
 
 
-## Functionalities
+## Functionalities :bust_in_silhouette:
 * [Report Types](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/Report-Types)
+* [User management](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/User-management)
 
 ## Screenshots
 Administration dashboard showing statistics
