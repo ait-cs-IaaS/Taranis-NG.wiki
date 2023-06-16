@@ -24,4 +24,4 @@ _In one of the next releases, it will also be possible to create Products._
 
 ## Screenshots
 Reports created today
-![Screenshot from 2023-06-16 08-32-38](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/d8b94fe8-0018-445c-85ea-624df4e6ebf6)
+![Screenshot from 2023-06-16 08-37-16](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/1244eb92-f43b-4726-8100-419732fc4136)
