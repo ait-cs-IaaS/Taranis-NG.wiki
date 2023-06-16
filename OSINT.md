@@ -17,5 +17,5 @@
 
 ## Screenshots
 Edit OSINT source
-![osint-1](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/60e7bbc5-3b8c-4dc8-90b9-44fcb1516dff)
+![osint-1](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/d75e9a09-8c3a-4126-86d7-6ab2f632169d)
 
