@@ -9,21 +9,22 @@ Different types of reports can be created. Those types can be created, updated a
 
 _In one of the next releases, it will also be possible to create Products from reports displayed in the Analyze endpoint._
 
-## Functionalities
-### CRUD [/analyze]
+## Functionalities [/analyze]
+### CRUD 
 * create: reports can be created for any given report type 
 * read: 
 * update: 
 * delete: 
 
-### Filter [/analyze]
+### Filter 
 * search: items can be filtered by string search
 * display: number of items displayed per page
 * offset: number that defines first item displayed
 * filter: filter by creation date
 * completed/incomplete: filter by report's status  
 
-### Report Types [/config/reportitems/types]
+## Functionalities [/config/reportitems/types]
+### Report Types 
 
 
 ## Screenshots
