@@ -28,17 +28,17 @@ see [Report Types](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/Report-Types)
 
 ## Screenshots
 Incomplete reports created today 
-![Screenshot from 2023-06-16 08-38-33](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/bf64b0ed-da18-4e58-8314-58246ff7b3bd)
+![analyze-1](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/bf64b0ed-da18-4e58-8314-58246ff7b3bd)
 
 
 Add new report item 
-![Screenshot from 2023-06-16 09-15-24](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/0867256a-279f-4149-b60a-2513389aa527)
+![analyze-2](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/0867256a-279f-4149-b60a-2513389aa527)
 
 Deleting multiple reports at once 
-![Screenshot from 2023-06-16 09-32-58](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/b55c2c6e-c828-4520-8ccc-02804fa82004)
+![analyze-3](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/b55c2c6e-c828-4520-8ccc-02804fa82004)
 
 
 Report item view 
-![Screenshot from 2023-06-16 09-35-19](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/417336b7-3400-4d55-bfcb-d32e9b102746)
+![analyze-4](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/417336b7-3400-4d55-bfcb-d32e9b102746)
 
 
