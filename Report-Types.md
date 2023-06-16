@@ -10,8 +10,8 @@ Admin users can manage report types (in the Administration tab). Each report typ
 ## Functionalities :bust_in_silhouette:
 
 ### CRUD 
-* create: Report types (including attribute groups) can be created ("NEW ITEM").
-* read & update: Report type (including attribute groups) can be updated by clicking on it in list. 
+* create: Report types can be created ("NEW ITEM"). After adding a new attribute group, different attributes can be added to this group.
+* read & update: Report types (including their attribute groups) can be updated by clicking on them in the list. 
 * delete: one or multiple reports can be deleted at once
 
 ## Screenshots
