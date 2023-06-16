@@ -1,5 +1,5 @@
 ## Welcome to the Taranis-NG wiki!
-
+## User Stories  
 
 ## Functionality  
 
@@ -13,7 +13,7 @@ Taranis-NG provides following functionalities:
 
 _Note: Functionalities marked with :bust_in_silhouette: are only accessible by admin users._
 
-## User Stories  
+
 
 
 ## Deployment 
