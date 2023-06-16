@@ -4,7 +4,7 @@
 
 
 ## Description
-Admin users can manage report types (in the Administration tab). Each report type can have different attribute groups. To those groups various attributes (Text Area, Date, TLP, CPE, etc.) can be added. 
+Admin users can manage report types (in the Administration tab). Each report type can have different attribute groups. To those groups various attributes (Text Area, Date, TLP, CPE, etc.) can be added. Report Types can be selected when creating new Reports (see [Analyze](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/Analyze)).
 
 
 ## Functionalities :bust_in_silhouette:
