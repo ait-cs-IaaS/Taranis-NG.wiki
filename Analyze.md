@@ -4,7 +4,7 @@
 
 
 ## Description
-The Analyze endpoint [/analyze] displays a list of all report items. They can be created, edited, deleted and filtered. 
+Analyze displays a list of all report items. They can be created, edited, deleted and filtered. 
 Different types of reports can be created. Those types can be managed by the _admin user_ in the Administration/Report Types endpoint (see [Report Types](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/Report-Types)).
 
 _In one of the next releases, it will also be possible to create Products from reports displayed in the Analyze endpoint._
