@@ -12,7 +12,7 @@ _In one of the next releases, it will also be possible to create Products from r
 ## Functionalities
 ### Analyze - CRUD 
 * create: reports can be created for any given report type ("NEW REPORT" button). After creating a new report, it can instantly be filled with data.
-* read & update: Details of reports can be edited/read by clicking on them.  News items added to reports (assess) are also displayed in the report item view.
+* read & update: details of reports can be edited/read by clicking on them.  News items added to reports (assess) are also displayed in the report item view.
 * delete: one or multiple reports can be deleted at once
 
 ### Analyze - Filter 
