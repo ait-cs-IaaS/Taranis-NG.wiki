@@ -4,17 +4,18 @@
 
 
 ## Description
+The current user has the ability to change various setting and can log out from the application.
 
 ## Functionalities
 
 ## User details 
-Username and organization are displayed.
+Username and user's organization are displayed.
 
 ### Change user settings 
 * Dark theme: change to dark theme 
 * Language: switch language (English, German, Slovak) 
-* Spellcheck: enable/disable spellcheck 
-* Hotkeys: 
+* [disabled] Spellcheck: enable/disable spellcheck 
+* [disabled] Hotkeys: enable/disable hotkeys
 
 ### Logout 
 User can log out. 
