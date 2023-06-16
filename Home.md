@@ -1,5 +1,4 @@
 ## Welcome to the Taranis-NG wiki!
-## User Stories  
 
 
 ## Functionality  
@@ -12,6 +11,9 @@ Taranis-NG provides following functionalities:
 - [User settings](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/User-settings)
 
 _Note: Functionalities marked with :bust_in_silhouette: are only accessible by admin users._
+
+## User Stories  
+
 
 ## Deployment 
 Details on how to deploy the application can be found here: [Deployment instructions](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/Deployment)
