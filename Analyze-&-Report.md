@@ -38,6 +38,5 @@ Analyze - Deleting multiple reports at once
 
 
 Analyze - Report item view 
-
 ![Screenshot from 2023-06-16 09-35-19](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/417336b7-3400-4d55-bfcb-d32e9b102746)
 
