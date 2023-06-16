@@ -11,16 +11,18 @@ _In one of the next releases, it will also be possible to create Products from r
 
 ## Functionalities
 ### CRUD 
-* create: reports can be created for any given report type ("NEW REPORT" button). After creating a new report, it can instantly be filled with data.
-* read & update: details of reports can be edited/read by clicking on them.  News items added to reports (assess) are also displayed in the report item view.
-* delete: one or multiple reports can be deleted at once
+* create: Reports can be created for any given report type ("NEW REPORT" button). After creating a new report, it can instantly be filled with data.
+* read & update: Details of reports can be edited/read by clicking on them.  News items added to reports (assess) are also displayed in the report item view.
+* delete: One or multiple reports can be deleted at once
+
+_Note: Reports can be set to "completed" by changing the switch button in the top of the report edit view._
 
 ### Filter 
-* search: items can be filtered by string search
-* display: number of items displayed per page
-* offset: number that defines first item displayed
-* filter: filter by creation date
-* completed/incomplete: filter by report's status  
+* search: Items can be filtered by string search
+* display: Number of items displayed per page
+* offset: Number that defines first item displayed
+* filter: Filter by creation date
+* completed/incomplete: Filter by report's status  
 
 ### Report Types :bust_in_silhouette:
 
