@@ -8,7 +8,8 @@
 ## Functionalities
 
 ## Screenshots
-Switch to user settings 
+Switch to user settings
+ 
 ![Screenshot from 2023-06-16 10-22-33](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/9d7e3b47-82b1-413a-a57f-cfc81c2ef673)
 
 Display user details 
