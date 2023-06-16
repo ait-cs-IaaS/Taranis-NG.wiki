@@ -19,8 +19,8 @@ _In one of the next releases, it will also be possible to create Products._
 * search: items can be filtered by string search
 * display: number of items displayed per page
 * offset: number that defines first item displayed
-* filter: Filter by creation date
-* completed/incomplete: select by report's status  
+* filter: filter by creation date
+* completed/incomplete: filter by report's status  
 
 ## Screenshots
 Incomplete reports created today
