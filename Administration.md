@@ -3,7 +3,7 @@
 
 
 ## Functionalities :bust_in_silhouette:
-* [Report Types](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/Report-Types)
+* [Report Types & Attributes](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/Report-Types-&-Attributes)
 * [User management](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/User-management)
 
 ## Screenshots
