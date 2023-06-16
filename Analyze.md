@@ -23,8 +23,6 @@ _In one of the next releases, it will also be possible to create Products._
 * completed/incomplete: select by report's status  
 
 ## Screenshots
-Reports created today
-![Screenshot from 2023-06-16 08-37-16](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/1244eb92-f43b-4726-8100-419732fc4136)
-
+Incomplete reports created today
 
 ![Screenshot from 2023-06-16 08-38-33](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/bf64b0ed-da18-4e58-8314-58246ff7b3bd)
