@@ -12,10 +12,7 @@
 * CRUD: sources can be creatd, updated and deleted. For each source a collector, feed URL and the content location can be defined among other things. 
 
 ### Nodes 
-* Trigger workers: News items get fetched 
-* CRUD: 
-
-### Bots 
+* Trigger workers: News items get fetched & von bot bearbeitet / -...
 
 ## Screenshots
 Edit OSINT source
