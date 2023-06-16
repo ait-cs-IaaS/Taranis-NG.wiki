@@ -40,3 +40,6 @@ Analyze - Deleting multiple reports at once
 Analyze - Report item view 
 ![Screenshot from 2023-06-16 09-35-19](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/417336b7-3400-4d55-bfcb-d32e9b102746)
 
+Report Types - Create new Report Type
+![Screenshot from 2023-06-16 09-39-24](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/04c3ad31-56e5-4bc4-a7a9-ff413266f85a)
+
