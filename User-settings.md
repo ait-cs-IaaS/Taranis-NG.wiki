@@ -23,11 +23,11 @@ User can log out.
 ## Screenshots
 Switch to user information, user settings or logout
  
-![Screenshot from 2023-06-16 10-22-33](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/9d7e3b47-82b1-413a-a57f-cfc81c2ef673)
+![user-1](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/9d7e3b47-82b1-413a-a57f-cfc81c2ef673)
 
 Display user details 
-![Screenshot from 2023-06-16 10-23-20](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/db1e46de-8f6a-42b8-b805-473f018621f2)
+![user-2](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/db1e46de-8f6a-42b8-b805-473f018621f2)
 
 Change user settings 
-![Screenshot from 2023-06-16 10-35-35](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/b1431c7d-4c9e-4775-88b8-58c9e0f6de6b)
+![user-3](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/b1431c7d-4c9e-4775-88b8-58c9e0f6de6b)
 
