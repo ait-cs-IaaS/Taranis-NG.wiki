@@ -4,7 +4,7 @@
 
 
 ## Description
-The Analyze endpoint [/analyze] displays a list of all currently open report items. They can be created, edited, deleted and filtered. 
+The Analyze endpoint [/analyze] displays a list of all report items. They can be created, edited, deleted and filtered. 
 Different types of reports can be created. Those types can be created, updated and deleted by the _admin user_ in the Administration/Report Types endpoint [/config/reportitems/types].
 
 _In one of the next releases, it will also be possible to create Products from reports displayed in the Analyze endpoint._
