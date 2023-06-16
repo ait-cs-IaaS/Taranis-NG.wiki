@@ -23,7 +23,7 @@ _In one of the next releases, it will also be possible to create Products from r
 * completed/incomplete: filter by report's status  
 
 ### Report Types  :bust_in_silhouette:
-Admin users can manage report types (Administration tab). Each report type can have different attribute groups. To those groups various attributes (Text Area, Date, TLP, CPE, etc.)
+Admin users can manage report types (Administration tab). Each report type can have different attribute groups. To those groups various attributes (Text Area, Date, TLP, CPE, etc.) can be added. 
 
 ## Screenshots
 Analyze - Incomplete reports created today 
