@@ -18,7 +18,7 @@ Username and user's organization are displayed.
 * [disabled] Hotkeys: Select/deselect hotkeys
 
 ### Logout 
-User can log out. 
+User can log out from application. 
 
 ## Screenshots
 Switch to user information, user settings or logout
