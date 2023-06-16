@@ -7,17 +7,20 @@
 
 ## Functionalities
 
+## User details 
+Username and organization are displayed.
+
 ### Change user settings 
 * Dark theme: change to dark theme 
 * Language: switch language (English, German, Slovak) 
-* Spellcheck: Enable spellcheck 
+* Spellcheck: enable/disable spellcheck 
 * Hotkeys: 
 
 ### Logout 
-
+User can log out. 
 
 ## Screenshots
-Switch to user settings / logout
+Switch to user information, user settings or logout
  
 ![Screenshot from 2023-06-16 10-22-33](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/9d7e3b47-82b1-413a-a57f-cfc81c2ef673)
 
