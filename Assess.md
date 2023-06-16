@@ -9,28 +9,34 @@ Assess displays a list of collected news items from various sources, which can b
 
 ## Functionalities
 ### Filters
-* search: items can be filtered by string search
-* display: number of items displayed per page 
-* offset: number that defines first item displayed
-* source group: filter items by particular source group
-* source: filter items by source 
-* range: define what time range (all, today, last week) is displayed
-* tag: filter by item's tag
-* read, important, items in reports, relevant: filter by item's state
-* sort: filter by published date, relevance
-* [DEBUG] chart properties: change threshold and max of second y-axis in item's graphic
+* search: Items can be filtered by string search
+* display: Number of items displayed per page 
+* offset: Number that defines first item displayed
+* source group: Filter items by particular source group
+* source: Filter items by source 
+* range: Define what time range (all, today, last week) is displayed
+* tag: Filter by item's tag
+* read, important, items in reports, relevant: Filter by item's state
+* sort: Filter by published date, relevance
+* [DEBUG] chart properties: Change threshold and max of second y-axis in item's graphic
 * [DEBUG] reload: 
 
 ### Items
 Items in list view:
 * open & details: Each item or item aggregation can be displayed in more detail
 * add to report: Add item to a report 
-* unread, mark as read, mark as important: item's state changes
-* delete: delete item
+* unread, mark as read, mark as important: Item's state changes
+* delete: Delete item
 * If multiple items are selected, those can be merged or added to reports at once (buttons in bottom bar appear).  
 
 Detail view: 
 * Relevance of item/aggregate can be changed with "up/down" buttons 
+
+Charts: 
+* Each item displays a chart if data has been aggregated in the last 7 days. 
+* Line and bar chart display the same data, which is the accumulation of items over the course of one day
+* The y-axis of the line chart can be adapted and is the same for all charts in the current items list. Therefore, charts can be compared properly. 
+
 
 ## Screenshots
 News items filtered by tag "Google", range "week" and sorted by relevance
