@@ -12,10 +12,15 @@
 * CRUD: sources can be creatd, updated and deleted. For each source a collector, feed URL and the content location can be defined among other things. 
 
 ### Nodes 
+* Trigger workers: News items get fetched 
+* CRUD: 
 
 ### Bots 
 
 ## Screenshots
 Edit OSINT source
 ![osint-1](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/d75e9a09-8c3a-4126-86d7-6ab2f632169d)
+
+Nodes
+![nodes](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/511890ce-7133-4a70-8f08-83cfa04f7e74)
 
