@@ -15,7 +15,7 @@ Username and user's organization are displayed.
 * Dark theme: Change to dark theme 
 * Language: Switch language (English, German, Slovak) 
 * Spellcheck: Enable/disable spellcheck 
-* [disabled] Hotkeys: Enable/disable hotkeys
+* [disabled] Hotkeys: Select/deselect hotkeys
 
 ### Logout 
 User can log out. 
