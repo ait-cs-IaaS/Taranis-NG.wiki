@@ -7,6 +7,7 @@ Taranis-NG provides following functionalities:
 
 - [Assess](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/Assess)
 - [Analyze](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/Analyze)
+- [Dashboard](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/Dashboard)
 - [Administration](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/Administration) :bust_in_silhouette:
 - [User settings](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/User-settings)
 
