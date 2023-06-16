@@ -40,7 +40,6 @@ Charts:
 
 ## Screenshots
 News items filtered by tag "Google", range "week" and sorted by relevance
-
 ![assess-1](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/0d402354-f660-4c06-a66f-a8e1cc66ee07)
 
 Selected items can be merged or added to reports (bottom bar appears)
