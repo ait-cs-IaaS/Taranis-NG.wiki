@@ -16,7 +16,7 @@ Admin users can manage report types (in the Administration tab). Each report typ
 
 ## Screenshots
 Create new Report Type
-![Screenshot from 2023-06-16 09-39-24](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/04c3ad31-56e5-4bc4-a7a9-ff413266f85a)
+![report-1](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/04c3ad31-56e5-4bc4-a7a9-ff413266f85a)
 
 Select new Attribute from list 
-![Screenshot from 2023-06-16 10-17-18](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/936ed3c3-7c85-4945-9c4c-195d6ddb00cc)
+![report-2](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/936ed3c3-7c85-4945-9c4c-195d6ddb00cc)
