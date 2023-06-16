@@ -5,7 +5,7 @@
 
 ## Description
 The admin user can access the Taranis API through Swagger UI. Swagger UI displays OpenAPI specifications as an interactive API documentation. 
-## Functionalities
+## Functionalities :bust_in_silhouette:
 see: [Swagger UI](https://swagger.io/tools/swagger-ui/)
 ## Screenshots
 Taranis instance is alive 
