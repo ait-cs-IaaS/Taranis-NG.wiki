@@ -5,7 +5,7 @@
 
 
 ## Description
-Assess endpoint displays a list of collected news items from various sources, which can be searched, filtered, and sorted based on different attributes (see [Filters](#Filters)). Furthermore, news items can be merged, add to reports, inspected in detail and have their state changed  (see [Items](#Items)).
+Assess displays a list of collected news items from various sources, which can be searched, filtered, and sorted based on different attributes (see [Filters](#Filters)). Furthermore, news items can be merged, add to reports, inspected in detail and have their state changed  (see [Items](#Items)).
 
 ## Functionalities
 ### Filters
