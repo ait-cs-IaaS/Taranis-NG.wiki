@@ -7,7 +7,7 @@
 Users, Organizations and Roles can be managed by admin users in the Administration tab. 
 ## Functionalities :bust_in_silhouette:
 ### Organizations
-Organizations can be added with following parameters defining them: name, description, address 
+Organizations can be added with following parameters defining them: name, description, address.
 ### Roles
 Define roles with certain permissions.
 ### Users 
