@@ -9,4 +9,4 @@ The admin user can access the Taranis API through Swagger UI. Swagger UI display
 see: [Swagger UI](https://swagger.io/tools/swagger-ui/)
 ## Screenshots
 Taranis instance is alive 
-![swagger-1](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/a4b22c2b-4b76-4a6f-a3b2-1e8ae1f8a355)
+![Screenshot from 2023-06-16 14-30-08](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/c4c84703-7124-49f0-b76a-2b76c5740752)
