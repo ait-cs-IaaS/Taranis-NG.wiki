@@ -1,2 +1,2 @@
-Following functionalities are given: 
+The following functionalities are given: 
 * [Report Types](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/Report-Types)
