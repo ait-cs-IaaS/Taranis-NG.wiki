@@ -6,6 +6,7 @@
 * [OSINT](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/OSINT)
 * [Report Types & Attributes](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/Report-Types-&-Attributes)
 * [User management](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/User-management)
+* [OpenAPI](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/OpenAPI)
 
 ## Screenshots
 Administration dashboard showing statistics
