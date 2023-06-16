@@ -9,7 +9,7 @@ Taranis-NG provides following functionalities:
 - [Administration](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/Administration) :bust_in_silhouette:
 - [User settings](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/User-settings)
 
-_Note: Functionalities marked with :bust_in_silhouette: are only accessible as admin user._
+_Note: Functionalities marked with :bust_in_silhouette: are only accessible by admin users._
 
 ## Deployment 
 Details on how to deploy the application can be found here: [Deployment instructions](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/Deployment)
