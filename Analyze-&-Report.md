@@ -34,8 +34,9 @@ Analyze - Add new report item
 ![Screenshot from 2023-06-16 09-15-24](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/0867256a-279f-4149-b60a-2513389aa527)
 
 Analyze - Deleting multiple reports at once 
-![Screenshot from 2023-06-16 09-18-56](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/38327045-7b4c-4b55-99d3-fd939a2693cb)
+![Screenshot from 2023-06-16 09-32-58](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/b55c2c6e-c828-4520-8ccc-02804fa82004)
 
-Analyze - Rep
+
+Analyze - Report item view 
 ![Screenshot from 2023-06-16 09-30-38](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/d4460fd1-6cd4-4cff-80cd-0912ed81ee45)
-ort item view 
+
