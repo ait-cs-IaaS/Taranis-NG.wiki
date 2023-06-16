@@ -23,7 +23,7 @@ _In one of the next releases, it will also be possible to create Products from r
 * filter: filter by creation date
 * completed/incomplete: filter by report's status  
 
-### Report Types 
+### Report Types  :bust_in_silhouette:
 
 
 ## Screenshots
