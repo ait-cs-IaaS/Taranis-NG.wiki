@@ -12,10 +12,10 @@ The current user has the ability to change various settings and can log out from
 Username and user's organization are displayed.
 
 ### Change user settings 
-* Dark theme: change to dark theme 
-* Language: switch language (English, German, Slovak) 
-* [disabled] Spellcheck: enable/disable spellcheck 
-* [disabled] Hotkeys: enable/disable hotkeys
+* Dark theme: Change to dark theme 
+* Language: Switch language (English, German, Slovak) 
+* [disabled] Spellcheck: Enable/disable spellcheck 
+* [disabled] Hotkeys: Enable/disable hotkeys
 
 ### Logout 
 User can log out. 
