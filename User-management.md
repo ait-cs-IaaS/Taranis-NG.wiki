@@ -11,7 +11,7 @@ Organizations can be added with following parameters defining them: name, descri
 ### Roles
 Define roles with certain permissions.
 ### Users 
-Manage users and assign them a role and organization.
+Manage users and assign them a role, permissions and an organization.
 
 ## Screenshots
 Add new Organization
@@ -21,5 +21,5 @@ Edit basic user role
 ![user-2](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/496ea0f9-0012-40e7-a5b1-f9983c94a4e7)
 
 Add new User 
-![user-3](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/0ba5fd09-e692-42ad-a917-1f04e37382df)
+![user-3](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/9d757b20-aa7d-45e1-a63b-8b0644744de0)
 
