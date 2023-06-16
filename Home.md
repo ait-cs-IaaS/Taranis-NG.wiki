@@ -7,7 +7,7 @@ Taranis-NG provides following functionalities:
 - [Assess](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/Assess)
 - [Analyze/Report](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/Analyze-&-Report)
 
-_Note: functionalities marked with :bust_in_silhouette: are only accessible as admin user._
+_Note: Functionalities marked with :bust_in_silhouette: are only accessible as admin user._
 
 ## Deployment 
 Details on how to deploy the application can be found here: [Deployment instructions](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/Deployment)
