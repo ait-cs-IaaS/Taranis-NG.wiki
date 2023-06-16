@@ -6,6 +6,7 @@ Taranis-NG provides following functionalities:
 
 - [Assess](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/Assess)
 - [Analyze/Report](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/Analyze-&-Report)
+- [User settings](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/User-settings)
 
 _Note: Functionalities marked with :bust_in_silhouette: are only accessible as admin user._
 
