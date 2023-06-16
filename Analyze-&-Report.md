@@ -11,9 +11,8 @@ _In one of the next releases, it will also be possible to create Products from r
 
 ## Functionalities
 ### Analyze - CRUD 
-* create: reports can be created for any given report type 
-* read: 
-* update: 
+* create: reports can be created for any given report type ("NEW REPORT" button). After creating a new report, it can instantly be filled with data.
+* read & update: 
 * delete: 
 
 ### Analyze - Filter 
@@ -33,3 +32,7 @@ Analyze - Incomplete reports created today
 
 Analyze - Add new report item 
 ![Screenshot from 2023-06-16 09-15-24](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/0867256a-279f-4149-b60a-2513389aa527)
+
+Deleting multiple reports at once 
+![Screenshot from 2023-06-16 09-18-56](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/38327045-7b4c-4b55-99d3-fd939a2693cb)
+
