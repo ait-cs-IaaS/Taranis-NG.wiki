@@ -21,7 +21,5 @@ Edit basic user role
 ![user-2](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/496ea0f9-0012-40e7-a5b1-f9983c94a4e7)
 
 Add new User 
-![user-3](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/b0decf44-3e75-4751-8c1b-d0453d6cfd87)
-
-
+![user-3](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/0ba5fd09-e692-42ad-a917-1f04e37382df)
 
