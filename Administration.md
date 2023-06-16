@@ -1,9 +1,6 @@
-* [Description](#description)
 * [Functionalities](#functionalities)
 * [Screenshots](#screenshots)
 
-
-## Description
 
 ## Functionalities
 * [Report Types](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/Report-Types)
