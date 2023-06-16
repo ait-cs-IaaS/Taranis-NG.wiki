@@ -4,13 +4,15 @@
 
 
 ## Description
+Admin users can manage report types (in the Administration tab). Each report type can have different attribute groups. To those groups various attributes (Text Area, Date, TLP, CPE, etc.) can be added. 
 
-[/config/reportitems/types]
 
 ## Functionalities :bust_in_silhouette:
 
 ### CRUD 
-Admin users can manage report types (Administration tab). Each report type can have different attribute groups. To those groups various attributes (Text Area, Date, TLP, CPE, etc.) can be added. 
+* create: Report types (including attribute groups) can be created ("NEW ITEM").
+* read & update: Report type (including attribute groups) can be updated by clicking on it in list. 
+* delete: one or multiple reports can be deleted at once
 
 ## Screenshots
 Create new Report Type
