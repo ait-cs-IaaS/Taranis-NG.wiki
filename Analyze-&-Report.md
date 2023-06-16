@@ -30,3 +30,4 @@ _In one of the next releases, it will also be possible to create Products from r
 Analyze - Incomplete reports created today 
 
 ![Screenshot from 2023-06-16 08-38-33](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/bf64b0ed-da18-4e58-8314-58246ff7b3bd)
+![Screenshot from 2023-06-16 09-13-44](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/9ee9d24d-cb78-47b1-b0f4-151c61f15af1)
