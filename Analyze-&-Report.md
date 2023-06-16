@@ -9,25 +9,24 @@ Different types of reports can be created. Those types can be managed (CRUD) by 
 
 _In one of the next releases, it will also be possible to create Products from reports displayed in the Analyze endpoint._
 
-## Functionalities [/analyze]
-### CRUD 
+## Functionalities
+### CRUD (analyze)
 * create: reports can be created for any given report type 
 * read: 
 * update: 
 * delete: 
 
-### Filter 
+### Filter (analyze)
 * search: items can be filtered by string search
 * display: number of items displayed per page
 * offset: number that defines first item displayed
 * filter: filter by creation date
 * completed/incomplete: filter by report's status  
 
-## Functionalities [/config/reportitems/types]
 ### Report Types 
 
 
 ## Screenshots
-Incomplete reports created today
+Incomplete reports created today (analyze endpoint)
 
 ![Screenshot from 2023-06-16 08-38-33](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/bf64b0ed-da18-4e58-8314-58246ff7b3bd)
