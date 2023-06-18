@@ -26,7 +26,7 @@ _Note: Reports can be set to "completed" by changing the switch button in the to
 
 ### Report Types :bust_in_silhouette:
 
-see [Report Types](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/Report-Types)
+see [Report Types & Attributes](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/Report-Types-&-Attributes)
 
 ## Screenshots
 Incomplete reports created today 
