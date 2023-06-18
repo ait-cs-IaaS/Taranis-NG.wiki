@@ -18,7 +18,7 @@ Assess displays a list of collected news items from various sources, which can b
 * tag: Filter by item's tag
 * read, important, items in reports, relevant: Filter by item's state
 * sort: Filter by published date, relevance
-* [DEBUG] chart properties: Change threshold and max of second y-axis in item's graphic
+* [DEBUG] chart properties: Change threshold and range of second y-axis in item's graphic
 * [DEBUG] reload: Update news items
 
 ### Items
