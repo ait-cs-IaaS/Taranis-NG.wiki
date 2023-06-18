@@ -5,14 +5,14 @@
 
 
 ## Description
-Assess displays a list of collected news items from various sources, which can be searched, filtered, and sorted based on different attributes (see [Filters](#Filters)). Furthermore, news items can be merged, add to reports, inspected in detail and have their state changed  (see [Items](#Items)).
+Assess displays a list of collected news items from various sources, which can be searched, filtered, and sorted based on different attributes (see [Filters](#Filters)). Furthermore, news items can be merged, added to reports, analyzed and have their state changed  (see [Items](#Items)).
 
 ## Functionalities
 ### Filters
 * search: Items can be filtered by string search
 * display: Number of items displayed per page 
 * offset: Number that defines first item displayed
-* source group: Filter items by particular source group
+* source group: Filter items by a particular source group
 * source: Filter items by source 
 * range: Define what time range (all, today, last week) is displayed
 * tag: Filter by item's tag
