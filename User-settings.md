@@ -8,7 +8,7 @@ Any user has the ability to change various settings and can log in/out from the 
 
 ## Functionalities
 
-## User details 
+### User details 
 Username and user's organization are displayed.
 
 ### Change user settings 
