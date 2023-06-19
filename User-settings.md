@@ -17,7 +17,7 @@ Username and user's organization are displayed.
 * Spellcheck: Enable/disable spellcheck 
 * [disabled] Hotkeys: Select/deselect hotkeys
 
-_Note: It is currently not possible to edit & delete Notification Templates. Therefore, this feature is not part of the wiki yet._
+_Note: It is currently not possible to edit & delete Notification Templates. Therefore, this feature is not described in the wiki yet._
 
 ## Screenshots
 Switch to user information, user settings or logout
