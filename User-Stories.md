@@ -3,8 +3,9 @@
 * [Vote on article](#vote-on-article)
 * [Tags](#tags)
 * [Create Report](#create-report)
-* [(Admin)Configure Nodes](#configure-nodes)
+* [(Admin)Configure Sources](#configure-sources)
 * [(Admin)Configure Users](#configure-users)
+* [(Admin)Configure Report Types](#configure-report-types)
 * [(Admin)Configure ACLs and roles](#configure-ACLs-and-roles)
 
 
@@ -30,8 +31,11 @@ A User wants to create a Report. So that it can later be shared.
 
 # Admin Stories 
 
-## Configure Nodes
-An admin wants to configure Bots, Collectors, Publishers & Presenter Nodes 
+## Configure Sources
+An admin wants to configure OSINT Sources to be gathered.
+
+## Configure Report Types
+An admin wants to configure new Report Types. 
 
 
 ## Configure Users
