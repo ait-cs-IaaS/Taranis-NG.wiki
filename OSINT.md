@@ -6,7 +6,7 @@
 ## Functionalities :bust_in_silhouette:
 
 ### OSINT Sources 
-* import/export: sources can be imported and exported as json 
+* Import/Export: Sources can be imported and exported as json 
 * CRUD: sources can be created, updated and deleted. For each source a collector, feed URL and the content location can be defined among other things. 
 
 ### Nodes 
