@@ -4,7 +4,7 @@
 
 
 ## Description
-The current user has the ability to change various settings and can log in/out from the application.
+Any user has the ability to change various settings and can log in/out from the application.
 
 ## Functionalities
 
