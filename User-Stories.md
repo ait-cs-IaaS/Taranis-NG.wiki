@@ -1,5 +1,5 @@
 * [Topics Dashboard](#Topics-Dashboard)
-* [Search and Filter](#search-filter-and-sort)
+* [Search, Filter and Sort](#search-filter-and-sort)
 * [Vote on article](#vote-on-article)
 * [Tags](#tags)
 * [Create Report](#create-report)
@@ -13,7 +13,7 @@
 A user wants to see the most important news topics, so that he can find relevant news items easier. 
  
 
-## Search, Filter and sort
+## Search, Filter and Sort
 A user wants to find News Items by searching for any text string. 
 He wants to get ranked list of results to further work with. 
  
