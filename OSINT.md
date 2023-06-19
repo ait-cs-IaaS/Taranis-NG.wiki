@@ -15,6 +15,6 @@
 Edit OSINT source
 ![osint-1](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/d75e9a09-8c3a-4126-86d7-6ab2f632169d)
 
-Create new Node
+Create new node
 ![nodes](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/511890ce-7133-4a70-8f08-83cfa04f7e74)
 
