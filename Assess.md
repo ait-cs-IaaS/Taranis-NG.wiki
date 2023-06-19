@@ -9,24 +9,24 @@ Assess displays a list of collected news items from various sources, which can b
 
 ## Functionalities
 ### Filters
-* search: Items can be filtered by string search
-* display: Number of items displayed per page 
-* offset: Number that defines first item displayed
-* source group: Filter items by a particular source group
-* source: Filter items by source 
-* range: Define what time range (all, today, last week) is displayed
-* tag: Filter by item's tag
-* read, important, items in reports, relevant: Filter by item's state
-* sort: Filter by published date, relevance
-* [DEBUG] chart properties: Change threshold and range of second y-axis in item's graphic
-* [DEBUG] reload: Update news items
+* Search: Items can be filtered by string search
+* Display: Number of items displayed per page 
+* Offset: Number that defines first item displayed
+* Source group: Filter items by a particular source group
+* Source: Filter items by source 
+* Range: Define what time range (all, today, last week) is displayed
+* Tag: Filter by item's tag
+* Read, important, items in reports, relevant: Filter by item's state
+* Sort: Filter by published date, relevance
+* [DEBUG] Chart properties: Change threshold and range of second y-axis in item's graphic
+* [DEBUG] Reload: Update news items
 
 ### Items
 Items in list view:
-* open & details: Each item or item aggregation can be displayed in more detail
-* add to report: Add item to a report 
-* unread, mark as read, mark as important: Item's state changes
-* delete: Delete item
+* Open & Details: Each item or item aggregation can be displayed in more detail
+* Add to report: Add item to a report 
+* Unread, mark as read, mark as important: Item's state changes
+* Delete: Delete item
 * If multiple items are selected, those can be merged or added to reports at once (buttons in bottom bar appear).  
 
 Detail view: 
