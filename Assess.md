@@ -14,7 +14,7 @@ Assess displays a list of collected news items from various sources, which can b
 * Offset: Number that defines first item displayed
 * Source group: Filter items by a particular source group
 * Source: Filter items by source 
-* Range: Define a time range (all, today, last week)
+* Range: Filter time range (all, today, last week)
 * Tag: Filter by item's tag
 * Read, important, items in reports, relevant: Filter by item's state
 * Sort: Filter by published date, relevance
