@@ -15,7 +15,7 @@ _After one of the next releases, it will also be possible to create products fro
 * Read & Update: Details of reports can be edited/read by clicking on them.  News items added to reports (assess) are also displayed in the report item view.
 * Delete: One or multiple reports can be deleted at once
 
-_Note: Reports can be set to "completed" by changing the switch button in the top of the report edit view._
+_Note: Reports can be set to "completed" by changing the switch button in the report edit view (top right)._
 
 ### Filter 
 * Search: Items can be filtered by string search
