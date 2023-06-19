@@ -1,5 +1,6 @@
 ## Welcome to the Taranis-NG wiki!
 ## User Stories  
+[User Stories](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/User-Stories)
 
 ## Functionality  
 
