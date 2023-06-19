@@ -11,9 +11,9 @@ When creating new Reports, one of the created report types have to be selected (
 ## Functionalities :bust_in_silhouette:
 
 ### Report Types - CRUD 
-* create: Report types can be created ("NEW ITEM"). After adding a new attribute group, different attributes can be added to this group.
-* read & update: Report types (including their attribute groups) can be updated by clicking on them in the list. 
-* delete: One or multiple reports can be deleted at once
+* Create: Report types can be created ("NEW ITEM"). After adding a new attribute group, different attributes can be added to this group.
+* Read & Update: Report types (including their attribute groups) can be updated by clicking on them in the list. 
+* Delete: One or multiple reports can be deleted at once
 
 ### Attributes 
 Attributes can be managed by the admin user. Besides name, description and default value also type, validator and validator parameter can be set. 
