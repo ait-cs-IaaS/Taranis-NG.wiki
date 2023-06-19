@@ -4,7 +4,7 @@
 
 
 ## Description
-The current user has the ability to change various settings and can log out from the application.
+The current user has the ability to change various settings and can log in/out from the application.
 
 ## Functionalities
 
@@ -17,8 +17,6 @@ Username and user's organization are displayed.
 * Spellcheck: Enable/disable spellcheck 
 * [disabled] Hotkeys: Select/deselect hotkeys
 
-### Logout 
-User can log out from application. 
 
 ## Screenshots
 Switch to user information, user settings or logout
