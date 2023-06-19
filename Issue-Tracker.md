@@ -1,4 +1,4 @@
-* Assess Tab Story card need more color.
+* Assess Tab Story card needs more color.
   * Affected URL: https://dev.taranis.cyberrange.rocks/assess
   * Priority: Low/Medium/High
   * Related Issue [Optional]: #999
