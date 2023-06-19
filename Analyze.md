@@ -21,7 +21,7 @@ _Note: Reports can be set to "completed" by changing the switch button in the re
 * Search: Items can be filtered by string search
 * Display: Number of items displayed per page
 * Offset: Number that defines first item displayed
-* Filter: Filter by creation date
+* Filter: Filter time range (creation date)
 * Completed/Incomplete: Filter by report's status  
 
 ### Report Types :bust_in_silhouette:
