@@ -1,3 +1,5 @@
+For new ideas / feature request just add a bullet point to: [New Ideas](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/New-Ideas)
+
 * Assess Tab Story cards need more color.
   * Affected URL: https://dev.taranis.cyberrange.rocks/assess
   * Priority: Low/Medium/High
