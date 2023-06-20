@@ -8,9 +8,9 @@ cd Taranis-NG/docker
 
 manual installation
 ```
-curl -o bmi_poc.zip https://github.com/...
-unzip bmi_poc.zip
-cd bmi_poc
+curl -O https://github.com/ait-cs-IaaS/Taranis-NG/releases/download/bmi_poc/BMI_POC.tar.gz
+tar xf BMI_POC.tar.gz
+cd BMI_POC
 ```
 
 ## Configuration
@@ -24,10 +24,7 @@ vim .env
 Edit file `.env` following mind following variables:
 
 ```
-TARANIS_NG_HTTPS_URI=https://localhost:4443
-TARANIS_NG_HOSTNAME=localhost
-TARANIS_NG_HTTPS_PORT=4443
-TARANIS_NG_HTTP_PORT=8080
+TARANIS_NG_PORT=8080
 ```
 
 ## Docker
