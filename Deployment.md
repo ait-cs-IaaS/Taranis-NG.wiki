@@ -1,21 +1,42 @@
-# Installation
+## Installation
 
-## clone via git
+clone via git
+```
+git clone https://github.com/ait-cs-IaaS/Taranis-NG.git
+cd Taranis-NG/docker
+```
 
-## manual installation
+manual installation
+```
+curl -o bmi_poc.zip https://github.com/...
+unzip bmi_poc.zip
+cd bmi_poc
+```
 
-# Configuration
+## Configuration
+
+Copy env.sample to .env
+```
+cp env.sample .env
+vim .env
+```
 
 Edit file `.env` following mind following variables:
 
+```
+TARANIS_NG_HTTPS_URI=https://localhost:4443
+TARANIS_NG_HOSTNAME=localhost
+TARANIS_NG_HTTPS_PORT=4443
+TARANIS_NG_HTTP_PORT=8080
+```
 
-# Docker
+## Docker
 
 `docker-compose up -d`
 
-# Initial Setup
+## Initial Setup
 
-Add OSINT Sources: 
+Add OSINT Sources:
 ```
 {
    "version":1,
