@@ -17,14 +17,18 @@ A user wants to see the most important news topics, so that he can find relevant
 ## Search, Filter and Sort
 A user wants to find News Items by searching for any text string. 
 He wants to get ranked list of results to further work with. 
- 
+
+https://dev.taranis.cyberrange.rocks/assess?search=Asus&range=week
 
 ## Vote on article
 A user wants to mark an item as important, so that it is easier to find later. 
  
 ## Tags 
 A user wants to find news times based on an “tag”, an attribute or an important keyword, so that he can easier find relevant news items. 
+
 https://dev.taranis.cyberrange.rocks/assess?tags=ICSA-23-166-01 
+
+https://dev.taranis.cyberrange.rocks/assess?tags=Siemens&tags=ICSA-23-166-10
 
 ## Create Report 
 A User wants to create a Report. So that it can later be shared. 
