@@ -24,7 +24,8 @@ A user wants to mark an item as important, so that it is easier to find later.
  
 ## Tags 
 A user wants to find news times based on an “tag”, an attribute or an important keyword, so that he can easier find relevant news items. 
-  
+https://dev.taranis.cyberrange.rocks/assess?tags=ICSA-23-166-01 
+
 ## Create Report 
 A User wants to create a Report. So that it can later be shared. 
 
