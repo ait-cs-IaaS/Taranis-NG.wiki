@@ -2,7 +2,7 @@
 
 manual installation
 ```
-curl -O https://github.com/ait-cs-IaaS/Taranis-NG/releases/download/bmi_poc/BMI_POC.tar.gz
+wget https://github.com/ait-cs-IaaS/Taranis-NG/releases/download/bmi_poc/BMI_POC.tar.gz
 tar xf BMI_POC.tar.gz
 cd BMI_POC
 ```
