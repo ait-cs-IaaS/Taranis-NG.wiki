@@ -7,7 +7,7 @@ tar xf BMI_POC.tar.gz
 cd BMI_POC
 ```
 
-Alternatively: clone via git
+Alternatively: clone via git (for latest version on `awake` branch)
 ```
 git clone https://github.com/ait-cs-IaaS/Taranis-NG.git
 cd Taranis-NG/docker/
