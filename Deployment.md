@@ -41,7 +41,7 @@ https://<url>:<TARANIS_NG_PORT>/login
 
 ## Initial Setup
 
-1. Open `https://<url>:<TARANIS_NG_PORT>/config/collectors/sources` and click [Import] to import .json (see below)
+1. Open `https://<url>:<TARANIS_NG_PORT>/config/collectors/sources` and click [Import] to import json-file with sources (see below)
 1. Go to `https://<url>:<TARANIS_NG_PORT>//config/nodes` and trigger workers 
 
 
