@@ -10,13 +10,13 @@ cd BMI_POC
 alternatively: clone via git
 ```
 git clone https://github.com/ait-cs-IaaS/Taranis-NG.git
+cd Taranis-NG/docker/
 ```
 
 ## Configuration
 
 Copy env.sample to .env
 ```
-cd Taranis-NG/docker/
 cp env.sample .env
 vim .env
 ```
