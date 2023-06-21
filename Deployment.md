@@ -1,16 +1,16 @@
 ## Installation
 
-clone via git
-```
-git clone https://github.com/ait-cs-IaaS/Taranis-NG.git
-cd Taranis-NG/docker
-```
-
 manual installation
 ```
 curl -O https://github.com/ait-cs-IaaS/Taranis-NG/releases/download/bmi_poc/BMI_POC.tar.gz
 tar xf BMI_POC.tar.gz
 cd BMI_POC
+```
+
+alternatively: clone via git
+```
+git clone https://github.com/ait-cs-IaaS/Taranis-NG.git
+cd Taranis-NG/docker
 ```
 
 ## Configuration
