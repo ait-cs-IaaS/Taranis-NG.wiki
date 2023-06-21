@@ -41,10 +41,11 @@ https://<url>:<TARANIS_NG_PORT>/login
 
 ## Initial Setup
 
-Open `https://<url>:<TARANIS_NG_PORT>/config/collectors/sources` and click [Import]:
-Go to `https://<url>:<TARANIS_NG_PORT>//config/nodes` and trigger workers 
+1. Open `https://<url>:<TARANIS_NG_PORT>/config/collectors/sources` and click [Import]:
+1. Go to `https://<url>:<TARANIS_NG_PORT>//config/nodes` and trigger workers 
 
 
+OSINT Sources examples:
 ![image](https://github.com/ait-cs-IaaS/Taranis-NG/assets/6696618/24bfa9d1-3405-4092-a56f-c1e1ef2ed974)
 
 
