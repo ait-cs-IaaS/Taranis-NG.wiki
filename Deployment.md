@@ -39,7 +39,7 @@ Use the application
 https://<url>:<TARANIS_NG_PORT>/login
 ```
 
-## Initial Setup
+## Initial Setup :bust_in_silhouette:
 
 1. Open `https://<url>:<TARANIS_NG_PORT>/config/collectors/sources` and click [Import] to import json-file with sources (see below)
 1. Go to `https://<url>:<TARANIS_NG_PORT>/config/nodes` and trigger workers 
