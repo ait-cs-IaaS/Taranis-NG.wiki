@@ -35,6 +35,7 @@ https://dev.taranis.cyberrange.rocks/assess?tags=Siemens&tags=ICSA-23-166-10
 ## Create Report 
 A User wants to create a Report. So that it can later be shared. 
 
+https://dev.taranis.cyberrange.rocks/report/0
 
 # Admin Stories 
 
