@@ -41,7 +41,7 @@ https://<url>:8080/login
 
 ## Initial Setup
 
-Open https://<url>:8080/config/collectors/sources and click [Import]:
+Open `https://<url>:8080/config/collectors/sources` and click [Import]:
 
 ![image](https://github.com/ait-cs-IaaS/Taranis-NG/assets/6696618/24bfa9d1-3405-4092-a56f-c1e1ef2ed974)
 
