@@ -1,13 +1,13 @@
 ## Installation
 
-manual installation
+Manual installation
 ```
 wget https://github.com/ait-cs-IaaS/Taranis-NG/releases/download/bmi_poc/BMI_POC.tar.gz
 tar xf BMI_POC.tar.gz
 cd BMI_POC
 ```
 
-alternatively: clone via git
+Alternatively: clone via git
 ```
 git clone https://github.com/ait-cs-IaaS/Taranis-NG.git
 cd Taranis-NG/docker/
