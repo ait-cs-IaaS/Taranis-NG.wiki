@@ -36,13 +36,13 @@ docker compose up -d
 
 Use the application 
 ```
-https://<url>:<TARANIS_NG_PORT>/login
+http://<url>:<TARANIS_NG_PORT>/login
 ```
 
 ## Initial Setup :bust_in_silhouette:
 
-1. Open `https://<url>:<TARANIS_NG_PORT>/config/collectors/sources` and click [Import] to import json-file with sources (see below)
-1. Go to `https://<url>:<TARANIS_NG_PORT>/config/nodes` and trigger workers 
+1. Open `http://<url>:<TARANIS_NG_PORT>/config/collectors/sources` and click [Import] to import json-file with sources (see below)
+1. Go to `http://<url>:<TARANIS_NG_PORT>/config/nodes` and trigger workers 
 1. Use the application as described in the documentation: [Functionalities](https://github.com/ait-cs-IaaS/Taranis-NG/wiki#functionality)
 
 
