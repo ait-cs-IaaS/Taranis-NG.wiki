@@ -17,6 +17,7 @@ cd Taranis-NG/docker
 
 Copy env.sample to .env
 ```
+cd Taranis-NG/docker/
 cp env.sample .env
 vim .env
 ```
