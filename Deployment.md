@@ -33,7 +33,13 @@ TARANIS_NG_PORT=8080
 
 ## Initial Setup
 
-Add OSINT Sources:
+Open https://<url>/config/collectors/sources and click [Import]:
+
+![image](https://github.com/ait-cs-IaaS/Taranis-NG/assets/6696618/24bfa9d1-3405-4092-a56f-c1e1ef2ed974)
+
+
+Example RSS Sources:
+
 ```
 {
    "version":1,
