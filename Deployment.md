@@ -20,7 +20,7 @@ Copy env.sample to .env
 cp env.sample .env
 ```
 
-Open file `.env` and check if following variable is set correctly:
+Open file `.env` and change port if needed:
 
 ```
 vim .env
@@ -36,12 +36,12 @@ docker compose up -d
 
 Use the application 
 ```
-https://<url>:8080/login
+https://<url>:<TARANIS_NG_PORT>/login
 ```
 
 ## Initial Setup
 
-Open `https://<url>:8080/config/collectors/sources` and click [Import]:
+Open `https://<url>:<TARANIS_NG_PORT>/config/collectors/sources` and click [Import]:
 
 ![image](https://github.com/ait-cs-IaaS/Taranis-NG/assets/6696618/24bfa9d1-3405-4092-a56f-c1e1ef2ed974)
 
