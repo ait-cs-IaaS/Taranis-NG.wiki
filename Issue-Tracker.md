@@ -1,14 +1,14 @@
 
 * Assess Tab Story cards need more color.
-  * Affected URL [Optional]: https://dev.taranis.cyberrange.rocks/assess
   * Priority: Low/Medium/High
+  * Affected URL [Optional]: https://dev.taranis.cyberrange.rocks/assess
   * Related Issue [Optional]: #999
 
 
 * Analyze Tab Story Cards can't be removed.
+  * Priority: Low/Medium/High
   * Details [Optional]: Stories can't be removed from a Report once they are added.
   * Affected URL [Optional]: https://dev.taranis.cyberrange.rocks/report/18
-  * Priority: Low/Medium/High
   * Related Issue [Optional]: #999
   * Screenshot [Optional]:  
 
@@ -19,5 +19,5 @@
   * Priority: Low
 
 * Publish on Update
-  * Feature to automatically (re-)publish Report if it was updated (new newsitems, ...)
+  * Details: Feature to automatically (re-)publish Report if it was updated (new newsitems, ...)
   * Priority: Low
