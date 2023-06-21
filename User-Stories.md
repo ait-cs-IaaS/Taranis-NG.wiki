@@ -30,6 +30,8 @@ https://dev.taranis.cyberrange.rocks/assess?tags=ICSA-23-166-01
 
 https://dev.taranis.cyberrange.rocks/assess?tags=Siemens&tags=ICSA-23-166-10
 
+=> Tag filter can result in empty Storylist: https://dev.taranis.cyberrange.rocks/assess?tags=Siemens&tags=ICSA-23-166-10&tags=Deutschland
+
 ## Create Report 
 A User wants to create a Report. So that it can later be shared. 
 
