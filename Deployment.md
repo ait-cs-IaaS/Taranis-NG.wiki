@@ -18,18 +18,18 @@ cd Taranis-NG/docker/
 Copy env.sample to .env
 ```
 cp env.sample .env
+```
+
+Open file `.env` and check if following variable is set correctly:
+
+```
 vim .env
-```
-
-Edit file `.env` following mind following variables:
-
-```
 TARANIS_NG_PORT=8080
 ```
 
 ## Docker
 
-`docker-compose up -d`
+`docker compose up -d`
 
 ## Initial Setup
 
