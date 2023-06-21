@@ -31,7 +31,7 @@ TARANIS_NG_PORT=8080
 
 Start-up application
 ```
-docker compose up -d
+docker-compose up -d
 ```
 
 Use the application 
