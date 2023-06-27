@@ -50,8 +50,8 @@
     hardened systems, The hardening is based on the fact that no containers may run under "root". This prevents Traefik from having the correct rights to 
     access the Docker socket.
 
-    [Running traefik as non-root in a container? - Traefik / Traefik v2 (latest) - Traefik Labs Community Forum](https://community.traefik.io/t/running- 
-    traefik-as-non-root-in-a-container/16381)
+    [Running traefik as non-root in a container? - Traefik / Traefik v2 (latest) - Traefik Labs Community Forum]
+    (https://community.traefik.io/t/running-traefik-as-non-root-in-a-container/16381)
   * Priority: High
 
 
