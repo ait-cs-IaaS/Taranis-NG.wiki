@@ -28,7 +28,7 @@
 
 * New OSINT-Source Feed not displayed
   * Details: When creating a new OSINT feed under "Administration", "OSINTSources" and "New Item", it is not immediately displayed in the list, only 
-             after refreshing the page or switching and switching back via any other page
+             after refreshing the page or switching back via any other page
   * Priority: Low
 
 * No visual feedback when marking or already marked Status "read"
@@ -41,7 +41,7 @@
   * Priority: Normal
 
 * Creating a new Organization is not possible
-  * Details: When creating a new organization via "New Item" after entering the information, an error message appears when applying (!Failed to create")
+  * Details: When creating a new organization via "New Item" after entering the information, an error message appears when applying ("Failed to create")
   * Priority: High
 
 * Using traefik with namespace remapping on hardening system failed
