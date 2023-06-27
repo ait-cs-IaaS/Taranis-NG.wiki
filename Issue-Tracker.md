@@ -21,3 +21,17 @@
 * Publish on Update
   * Details: Feature to automatically (re-)publish Report if it was updated (new newsitems, ...)
   * Priority: Low
+
+* FEED URL is not displayed
+  * Details: The FEED URL is not displayed in the "OSINTSources" overview page for an entry of the "Web Collector" collector type
+  * Priority: Low
+
+* New OSINT-Source Feed not displayed
+  * Details: When creating a new OSINT feed under "Administration", "OSINTSources" and "New Item", it is not immediately displayed in the list, only 
+             after refreshing the page or switching and switching back via any other page
+  * Priority: Low
+
+* No visual feedback when marking or already marked Status "read"
+  * No visual feedback as to whether an item was tagged with "read", the "unread" button is only visible when the item listing is called up again
+  * Priority: Low
+
