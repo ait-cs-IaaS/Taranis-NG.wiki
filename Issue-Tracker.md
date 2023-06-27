@@ -32,7 +32,8 @@
   * Priority: Low
 
 * No visual feedback when marking or already marked Status "read"
-  * No visual feedback as to whether an item was tagged with "read", the "unread" button is only visible when the item listing is called up again
+  * Details: No visual feedback as to whether an item was tagged with "read", the "unread" button is only visible when the item listing is called up 
+    again
   * Priority: Low
 
 * Error-Message creating a new feed
