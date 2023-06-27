@@ -45,6 +45,11 @@
   * Details: When creating a new organization via "New Item" after entering the information, an error message appears when applying ("Failed to create")
   * Priority: High
 
+* Creating a new SourceGroup is not possible
+  * Details: When creating a new SourceGroup via "New Item" after entering the information, an error message appears when applying ("Failed to create 
+             (name)")
+  * Priority: High
+
 * Using traefik with namespace remapping on hardening system failed
   * Details: Deployment attempt on the hardened development environment failed because hardening measures do not allow Traefik to run (use of namespace 
              remapping, prevents containers from having read and write access to files that are in the host system), which means that Traefik cannot be 
