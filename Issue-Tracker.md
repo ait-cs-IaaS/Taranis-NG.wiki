@@ -27,28 +27,29 @@
   * Priority: Low
 
 * New OSINT-Source Feed not displayed
-  * Details: When creating a new OSINT feed using "Administration", "OSINTSources" and "New Item", it is not immediately displayed in the list, only 
-             after refreshing the page or switching back via any other page
+  * Details: When creating a new OSINT feed using "Administration", "OSINTSources" and "New Item", it is not immediately displayed in the list, only after refreshing the page or switching back via any other page
   * Priority: Low
 
 * No visual feedback when marking or already marked Status "read"
-  * Details: No visual feedback as to whether an item was tagged with "read", the "unread" button is only visible when the item listing is called up 
-             again
+  * Details: No visual feedback whether an item was tagged with "read", the "unread" button is only visible when the item listing is called up again
   * Priority: Low
 
-* Error-Message creating a new feed
-  * Details: Error message (delayed) after creating a new feed (e.g. room 362, https://room362.com/post/index.xml), Error message after about 45-80 
-             seconds "Failed to create (entry name) CLOSE", entry created anyway, and visible in the listing after update
+* Error-Message creating a new feed - [✅]
+  * Details: Error message (delayed) after creating a new feed (e.g. room 362, https://room362.com/post/index.xml), Error message after about 45-80 seconds "Failed to create (entry name) CLOSE", entry created anyway, and visible in the listing after update
   * Priority: Normal
+  * Fixed in: https://github.com/ait-cs-IaaS/Taranis-NG/pull/105
 
-* Creating a new Organization is not possible
+* Creating a new Organization is not possible - [✅]
   * Details: When creating a new organization via "New Item" after entering the information, an error message appears when applying ("Failed to create")
   * Priority: High
+  * Fixed in: https://github.com/ait-cs-IaaS/Taranis-NG/pull/105
 
-* Creating a new SourceGroup is not possible
+* Creating a new SourceGroup is not possible - [✅]
   * Details: When creating a new SourceGroup via "New Item" after entering the information, an error message appears when applying ("Failed to create 
              (name)")
   * Priority: High
+  * Fixed in: https://github.com/ait-cs-IaaS/Taranis-NG/pull/105
+
 
 * Using traefik with namespace remapping on hardening system failed - [✅]
   * Details: Deployment attempt on the hardened development environment failed because hardening measures do not allow Traefik to run (use of namespace 
@@ -59,5 +60,6 @@
              [Running traefik as non-root in a container? - Traefik / Traefik v2 (latest) - Traefik Labs Community Forum]
              (https://community.traefik.io/t/running-traefik-as-non-root-in-a-container/16381)
   * Priority: High
+  * Remark: To be discussed next Status Telco
 
 
