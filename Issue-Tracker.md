@@ -51,7 +51,7 @@
   * Fixed in: https://github.com/ait-cs-IaaS/Taranis-NG/pull/105
   * Filter issues see: https://github.com/ait-cs-IaaS/Taranis-NG/issues/114
 
-* Using traefik with namespace remapping on hardening system failed :ok:
+* Using traefik with namespace remapping on hardening system failed :warning:
   * Details: Deployment attempt on the hardened development environment failed because hardening measures do not allow Traefik to run (use of namespace 
              remapping, prevents containers from having read and write access to files that are in the host system), which means that Traefik cannot be 
              used in hardened systems, The hardening is based on the fact that no containers may run under "root". This prevents Traefik from having the 
