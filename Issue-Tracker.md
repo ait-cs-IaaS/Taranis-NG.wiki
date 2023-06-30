@@ -1,3 +1,7 @@
+:ok: // Processed by AIT if is set
+
+:warning: // Needs to be discussed 
+
 
 * Assess Tab Story cards need more color.
   * Priority: Low/Medium/High
@@ -5,7 +9,7 @@
   * Related Issue [Optional]: #999
 
 
-* Analyze Tab Story Cards can't be removed. :ok: // Processed by AIT if Checkmark is set
+* Analyze Tab Story Cards can't be removed. 
   * Priority: Low/Medium/High
   * Details [Optional]: Stories can't be removed from a Report once they are added.
   * Affected URL [Optional]: https://dev.taranis.cyberrange.rocks/report/18
