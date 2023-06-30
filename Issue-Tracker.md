@@ -5,7 +5,7 @@
   * Related Issue [Optional]: #999
 
 
-* Analyze Tab Story Cards can't be removed. [✓] // Processed by AIT if Checkmark is set
+* Analyze Tab Story Cards can't be removed. [✅] // Processed by AIT if Checkmark is set
   * Priority: Low/Medium/High
   * Details [Optional]: Stories can't be removed from a Report once they are added.
   * Affected URL [Optional]: https://dev.taranis.cyberrange.rocks/report/18
@@ -50,7 +50,7 @@
              (name)")
   * Priority: High
 
-* Using traefik with namespace remapping on hardening system failed - [✓]
+* Using traefik with namespace remapping on hardening system failed - [✅]
   * Details: Deployment attempt on the hardened development environment failed because hardening measures do not allow Traefik to run (use of namespace 
              remapping, prevents containers from having read and write access to files that are in the host system), which means that Traefik cannot be 
              used in hardened systems, The hardening is based on the fact that no containers may run under "root". This prevents Traefik from having the 
