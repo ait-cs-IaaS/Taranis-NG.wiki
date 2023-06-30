@@ -49,6 +49,7 @@
              (name)")
   * Priority: High
   * Fixed in: https://github.com/ait-cs-IaaS/Taranis-NG/pull/105
+  * Filter issues see: https://github.com/ait-cs-IaaS/Taranis-NG/issues/114
 
 
 * Using traefik with namespace remapping on hardening system failed :ok:
