@@ -1,4 +1,4 @@
-:ok: // Processed by AIT if is set
+:ok: // Processed by AIT if set
 
 :warning: // Needs to be discussed 
 
