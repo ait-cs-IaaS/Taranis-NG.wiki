@@ -5,7 +5,7 @@
   * Related Issue [Optional]: #999
 
 
-* Analyze Tab Story Cards can't be removed. [🍏] // Processed by AIT if Checkmark is set
+* Analyze Tab Story Cards can't be removed. :ok: // Processed by AIT if Checkmark is set
   * Priority: Low/Medium/High
   * Details [Optional]: Stories can't be removed from a Report once they are added.
   * Affected URL [Optional]: https://dev.taranis.cyberrange.rocks/report/18
@@ -34,17 +34,17 @@
   * Details: No visual feedback whether an item was tagged with "read", the "unread" button is only visible when the item listing is called up again
   * Priority: Low
 
-* Error-Message creating a new feed - [🍏]
+* Error-Message creating a new feed - :ok:
   * Details: Error message (delayed) after creating a new feed (e.g. room 362, https://room362.com/post/index.xml), Error message after about 45-80 seconds "Failed to create (entry name) CLOSE", entry created anyway, and visible in the listing after update
   * Priority: Normal
   * Fixed in: https://github.com/ait-cs-IaaS/Taranis-NG/pull/105
 
-* Creating a new Organization is not possible - [🍏]
+* Creating a new Organization is not possible - :ok:
   * Details: When creating a new organization via "New Item" after entering the information, an error message appears when applying ("Failed to create")
   * Priority: High
   * Fixed in: https://github.com/ait-cs-IaaS/Taranis-NG/pull/105
 
-* Creating a new SourceGroup is not possible - [🍏]
+* Creating a new SourceGroup is not possible - :ok:
   * Details: When creating a new SourceGroup via "New Item" after entering the information, an error message appears when applying ("Failed to create 
              (name)")
   * Priority: High
