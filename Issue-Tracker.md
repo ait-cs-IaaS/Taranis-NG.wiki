@@ -65,6 +65,5 @@
              [Running traefik as non-root in a container? - Traefik / Traefik v2 (latest) - Traefik Labs Community Forum]
              (https://community.traefik.io/t/running-traefik-as-non-root-in-a-container/16381)
   * Priority: High
-  * Remark: To be discussed next Status Telco
-
+  * Remark: Traefik now removed from [compose.yml](https://github.com/ait-cs-IaaS/Taranis-NG/blob/awake/docker/compose.yml)
 
