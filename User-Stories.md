@@ -32,10 +32,13 @@ https://dev.taranis.cyberrange.rocks/assess?tags=Siemens&tags=ICSA-23-166-10
 
 => Tag filter can result in empty Storylist: https://dev.taranis.cyberrange.rocks/assess?tags=Siemens&tags=ICSA-23-166-10&tags=Deutschland&tags=xxxxx
 
-|functionality|priority| issues |
-|-------------|--------|--------|
-|[Asses#filters](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/Assess#filters)|1|[#134](https://github.com/ait-cs-IaaS/Taranis-NG/issues/134)|
-
+|functionality|priority| issues | description  |
+|-------------|--------|--------|--------|
+|[Asses#filters](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/Assess#filters)|low|[#134](https://github.com/ait-cs-IaaS/Taranis-NG/issues/134)| [BUGFIX] Filtering issues with sepcial charcters  |
+| |medium | [#126](https://github.com/ait-cs-IaaS/Taranis-NG/issues/126)| Update WordLists for filtering/tagging  | 
+| | low | |individualisierte Queries/zusammengesetzte Tags  | 
+| | | | | 
+| | | | | 
 
 ## Create Report 
 A User wants to create a Report. So that it can later be shared. 
