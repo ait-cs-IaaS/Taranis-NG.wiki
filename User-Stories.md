@@ -32,6 +32,11 @@ https://dev.taranis.cyberrange.rocks/assess?tags=Siemens&tags=ICSA-23-166-10
 
 => Tag filter can result in empty Storylist: https://dev.taranis.cyberrange.rocks/assess?tags=Siemens&tags=ICSA-23-166-10&tags=Deutschland&tags=xxxxx
 
+|functionality|priority| issues |
+|-------------|--------|--------|
+|[Asses#filters](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/Assess#filters)|1|[#134](https://github.com/ait-cs-IaaS/Taranis-NG/issues/134)|
+
+
 ## Create Report 
 A User wants to create a Report. So that it can later be shared. 
 
