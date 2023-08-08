@@ -37,8 +37,8 @@ https://dev.taranis.cyberrange.rocks/assess?tags=Siemens&tags=ICSA-23-166-10
 |[Asses#filters](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/Assess#filters)|low|[#134](https://github.com/ait-cs-IaaS/Taranis-NG/issues/134)| [BUGFIX] Filtering issues with sepcial charcters  |
 | | medium/high (after story clustering) | [#126](https://github.com/ait-cs-IaaS/Taranis-NG/issues/126)| Update WordLists for filtering/tagging  | 
 | | low | |individualisierte Queries/zusammengesetzte Tags (email Florian) | 
-| | | | | 
-| | | | | 
+| | medium | [#110](https://github.com/ait-cs-IaaS/Taranis-NG/issues/110) | reset the news_item_filter in FilterStore |  
+
 
 ## Create Report 
 A User wants to create a Report. So that it can later be shared. 
