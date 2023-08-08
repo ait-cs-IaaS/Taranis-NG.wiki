@@ -35,8 +35,8 @@ https://dev.taranis.cyberrange.rocks/assess?tags=Siemens&tags=ICSA-23-166-10
 |functionality|priority| issues | description  |
 |-------------|--------|--------|--------|
 |[Asses#filters](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/Assess#filters)|low|[#134](https://github.com/ait-cs-IaaS/Taranis-NG/issues/134)| [BUGFIX] Filtering issues with sepcial charcters  |
-| |medium | [#126](https://github.com/ait-cs-IaaS/Taranis-NG/issues/126)| Update WordLists for filtering/tagging  | 
-| | low | |individualisierte Queries/zusammengesetzte Tags  | 
+| | medium/high (after story clustering) | [#126](https://github.com/ait-cs-IaaS/Taranis-NG/issues/126)| Update WordLists for filtering/tagging  | 
+| | low | |individualisierte Queries/zusammengesetzte Tags (email Florian) | 
 | | | | | 
 | | | | | 
 
