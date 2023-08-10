@@ -3,6 +3,7 @@
 * [Vote on article](#vote-on-article)
 * [Tags](#tags)
 * [Create Report](#create-report)
+* [(Admin)Word Lists](#word-lists)
 * [(Admin)Configure Sources](#configure-sources)
 * [(Admin)Configure Users](#configure-users)
 * [(Admin)Configure Report Types](#configure-report-types)
@@ -46,6 +47,9 @@ A User wants to create a Report. So that it can later be shared.
 https://dev.taranis.cyberrange.rocks/report/0
 
 # Admin Stories 
+
+## Word Lists
+An admin wants to use Word Lists to either Filter News Items while collecting, or enhance them with a Bot.
 
 ## Configure Sources
 An admin wants to configure OSINT Sources to be gathered.
