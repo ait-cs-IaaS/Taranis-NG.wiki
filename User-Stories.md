@@ -50,6 +50,8 @@ https://dev.taranis.cyberrange.rocks/report/0
 
 ## Word Lists
 An admin wants to use Word Lists to either Filter News Items while collecting, or enhance them with a Bot.
+The admin should be able to import & export a wordlist. And use the wordlist based on its designated usage.
+For example to add Tags with the word_list_bot.
 
 ## Configure Sources
 An admin wants to configure OSINT Sources to be gathered.
