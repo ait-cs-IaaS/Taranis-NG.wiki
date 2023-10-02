@@ -53,7 +53,7 @@ An admin wants to use Word Lists to either Filter News Items while collecting, o
 The admin should be able to import & export a wordlist. And use the wordlist based on its designated usage.
 For example to add Tags with the word_list_bot.
 
-![wordlist drawio](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/e4184c3b-908b-4b74-9590-a6594978d85f)
+![wordlist drawio (1)](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/5c88fd75-1ba5-4956-a200-616ed0394ef5)
 
 
 ## Configure Sources
