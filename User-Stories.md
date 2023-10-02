@@ -56,11 +56,11 @@ For example to add Tags with the word_list_bot.
 ![wordlist_1](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/dcd510a9-b9a3-43cb-a616-2a241cec3fef)
 
 
-![wordlist_2](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/ecf3c284-cb8a-4dd5-b98b-4333fbf802c2){width=4%}
+![wordlist_2](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/ecf3c284-cb8a-4dd5-b98b-4333fbf802c2){width=50%}
 
-![wordlist_3](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/ef8a7a55-6f0a-4515-a656-888289e8c355)
+![wordlist_3](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/ef8a7a55-6f0a-4515-a656-888289e8c355){width=50%}
 
-![wordlist_4](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/e368fe0b-65ab-405a-bf8e-c08ad2e3af92)
+![wordlist_4](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/e368fe0b-65ab-405a-bf8e-c08ad2e3af92){width=50%}
 
 
 
