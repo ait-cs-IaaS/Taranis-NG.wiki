@@ -22,15 +22,18 @@
 
 * Publish Button directly in Report Detail View
   * Priority: Low
+  * Issues see: https://github.com/ait-cs-IaaS/Taranis-NG/issues/138
+  * Remark: If autopublish is set to true, all related products will be republished as soon as a report changes, a button to trigger a "update" could be added if necessary, after the autopublish is implemented.
 
 * Publish on Update
   * Details: Feature to automatically (re-)publish Report if it was updated (new newsitems, ...)
   * Priority: Low
+  * Issues see: https://github.com/ait-cs-IaaS/Taranis-NG/issues/138
 
-* No visual feedback when marking or already marked Status "read"
+* No visual feedback when marking or already marked Status "read" :ok:
   * Details: No visual feedback whether an item was tagged with "read", the "unread" button is only visible when the item listing is called up again
   * Priority: Low
-
+  * Fixed in: https://github.com/ait-cs-IaaS/Taranis-NG/commit/46cf669864a90019a7a5e658bf37fa12f7e19ae3
 
 
 ***
