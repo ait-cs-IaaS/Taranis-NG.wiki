@@ -3,7 +3,7 @@
 
 
 ## Functionalities :bust_in_silhouette:
-* [OSINT](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/OSINT)
+* [OSINT workflow](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/OSINT-workflow)
 * [Report Types & Attributes](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/Report-Types-&-Attributes)
 * [User management](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/User-management)
 * [OpenAPI](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/OpenAPI)
