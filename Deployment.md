@@ -52,6 +52,6 @@ OSINT Sources examples:
 
 Example RSS Sources:
 
-https://github.com/ait-cs-IaaS/Taranis-NG/blob/140fe0f4bb3bed8e78621df690729516c052a4dc/src/core/tests/functional/osint_sources_test_data_v2.json
+https://github.com/ait-cs-IaaS/Taranis-NG/blob/awake/src/core/tests/functional/osint_sources_test_data_v1.json
 
-https://github.com/ait-cs-IaaS/Taranis-NG/blob/140fe0f4bb3bed8e78621df690729516c052a4dc/src/core/tests/functional/osint_sources_test_data_v1.json
+https://github.com/ait-cs-IaaS/Taranis-NG/blob/awake/src/core/tests/functional/osint_sources_test_data_v2.json
