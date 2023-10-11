@@ -6,7 +6,7 @@
 * [Create OSINT Sources](1-osint-sources)
 * [](#)
 
-### 1. Create OSINT Sources 
+### 1. Create OSINT Sources
 
 * Import/Export: Sources can be imported and exported as json 
 * CRUD: Sources can be created, updated and deleted. For each source a collector, feed URL and the content location can be defined among other things. 
