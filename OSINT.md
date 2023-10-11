@@ -12,7 +12,7 @@
 _Note: So far we have used an RSS collector with following sources: [Inital setup](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/Deployment#initial-setup)_
 
 ### Nodes 
-* Trigger workers: News items get fetched and processed by bots.
+* Trigger workers: All news items get fetched and processed by bots.
 ## Screenshots
 Edit OSINT source
 ![osint-1](https://github.com/ait-cs-IaaS/Taranis-NG/assets/88492381/d75e9a09-8c3a-4126-86d7-6ab2f632169d)
