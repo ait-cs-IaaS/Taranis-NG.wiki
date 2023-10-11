@@ -3,7 +3,7 @@
 ## Functionalities :bust_in_silhouette:
 
 
-* [Create OSINT Sources](1-osint-sources)
+* [Create OSINT Sources](1-create-osint-sources)
 * [](#)
 
 ### 1. Create OSINT Sources
@@ -14,4 +14,4 @@
 _Note: So far we have used an RSS collector with following sources: [Inital setup](https://github.com/ait-cs-IaaS/Taranis-NG/wiki/Deployment#initial-setup)_
 
 
-### 
+### 2. 
